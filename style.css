@@ -16,3 +16,6 @@ img.shot { width:100%; border:1px solid var(--line); border-radius:10px; margin:
 nav { margin: 14px 0 0; font-size:.95rem; }
 nav a { margin-right: 16px; }
 footer { margin-top: 48px; font-size:.9rem; color: var(--muted); }
+
+.install{display:inline-block;padding:.6rem 1.2rem;border-radius:8px;background:#1a73e8;color:#fff;font-weight:600;text-decoration:none}
+.install:hover{background:#1558b8}
